@@ -68,7 +68,7 @@ Order of trust when answering:
     next request carries. Click one to take it out of what the model is sent
     (the chat still shows it; click again to put it back), or "Keep latest"
     1 / 3 / 5; "Put all back" undoes it. Remembered per chat.
-  - Voice input: Cmd/Ctrl+Shift+V (set up in Settings › Speech).
+  - Press Cmd/Ctrl+Shift+V for voice input. Set it up in Settings › Voice.
 - **Workspace panel** (right, Cmd/Ctrl+Alt+B) for chats in a project, with
   tabs **Terminal** (Cmd/Ctrl+J), **Changes** — the git diff
   (Cmd/Ctrl+D), **Files** (Cmd/Ctrl+P finds a file), and **Browser**;
@@ -111,7 +111,8 @@ one-shot in-thread subagents via `Task`):
 
 ### Settings (Cmd/Ctrl+,)
 
-Sections, top to bottom, with what each holds:
+Expand **More** in the Settings sidebar to see the AI, Computer, Connect
+and System groups.
 
 - **General** — language, startup, window behaviour, app icon, Quick Chat,
   "Use Herdr" (Alma and Herdr / Alma only / Herdr only), Permission Request
@@ -148,8 +149,8 @@ Sections, top to bottom, with what each holds:
 - **Plugins** — installed plugins, marketplace, and **Create with AI** (or use the bundled `plugin-creator` skill in chat to build custom plugins from natural language).
 - **Hooks** — shell commands that run at lifecycle events.
 - **Scheduled Tasks** — prompts Alma runs on a schedule.
-- **Speech** — voice input engine and models.
-- **Text-to-Speech** — the voice Alma reads replies aloud with.
+- **Voice** — choose the speech input engine and model. On the same page,
+  use Read Aloud to choose the voice that reads replies.
 - **People** — profiles that match one person across Telegram, Discord,
   Feishu and others.
 - **Web Search** — which search provider the web-search skill uses.
@@ -179,13 +180,16 @@ Sections, top to bottom, with what each holds:
 - **Personal agent** — the agent that acts for you, and what it may do
   (Allow / Ask first / Never for web, browser, files, sending messages,
   paying).
+- **Bots & Rooms** — under More › Connect. Create and edit bots, manage
+  their routines and memory, or create a room where several bots work together.
 - **Permissions** — the operating system permissions Alma needs
   (Accessibility, Screen Recording). Tool approval is under General ›
   Permission Request.
 - **Usage** — tokens and cost (Cmd/Ctrl+U opens it).
 - **About** — version and updates (Check for Updates).
 
-The search field at the top of Settings filters sections by name.
+Search at the top of Settings for an individual setting. Select a result to
+open its section and jump to the matching control.
 
 ### Keyboard shortcuts (defaults; macOS shown, Ctrl on Windows/Linux)
 
@@ -231,6 +235,8 @@ The search field at the top of Settings filters sections by name.
 | Side Chat | Cmd+Alt+S |
 | Run Action | Cmd+Shift+R |
 | Mark Done and Next | Cmd+Shift+S |
+| Archive Conversation | Cmd+Shift+Backspace |
+| Delete Conversation | Cmd+Alt+Backspace |
 
 ## iPhone and Android apps
 
