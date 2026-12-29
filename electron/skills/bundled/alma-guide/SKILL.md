@@ -245,6 +245,7 @@ control. Esc clears the search.
 | Focus input | Cmd+L |
 | Regenerate title | Cmd+Alt+R |
 | Previous turn / Next turn | Cmd+Alt+↑ / Cmd+Alt+↓ |
+| Retry interrupted turn | F5 |
 | Side chat | Cmd+Alt+S |
 | Run action | Cmd+Shift+R |
 | Mark done and next | Cmd+Shift+S |
